@@ -1,0 +1,847 @@
+{
+  "name": "uk-asylum",
+  "title": "UK Asylum Claims, Decisions and Backlog by Nationality",
+  "description": "The number of people waiting for a first decision on a UK asylum claim fell from a peak of 175,000 in June 2023 to 41,000 in September 2026. Quarterly asylum claims, decisions and grant rates since 2001 and people waiting since 2010, by nationality.",
+  "keywords": [
+    "UK asylum statistics",
+    "asylum backlog UK",
+    "asylum claims by nationality",
+    "asylum seekers UK numbers",
+    "asylum grant rate UK",
+    "small boat asylum claims",
+    "Home Office asylum data",
+    "refugees UK"
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Home Office, Immigration system statistics data tables: asylum claims and initial decisions (Asy_D01, Asy_D01a, Asy_D02) and asylum claims awaiting a decision (Asy_D03)",
+      "path": "https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 130,
+    "gate": {
+      "resources": {
+        "quarterly": {
+          "key": "date",
+          "dateField": "date",
+          "maxKeyLoss": 0
+        },
+        "claims-by-nationality": {
+          "key": [
+            "date",
+            "nationality"
+          ],
+          "dateField": "date"
+        },
+        "decisions-by-nationality": {
+          "key": [
+            "date",
+            "nationality"
+          ],
+          "dateField": "date"
+        },
+        "decisions-by-outcome": {
+          "key": [
+            "date",
+            "outcome_group",
+            "outcome"
+          ],
+          "dateField": "date"
+        },
+        "waiting-by-nationality": {
+          "key": [
+            "date",
+            "nationality"
+          ],
+          "dateField": "date"
+        },
+        "waiting-by-duration": {
+          "key": [
+            "date",
+            "time_waiting"
+          ],
+          "dateField": "date",
+          "maxKeyLoss": 0
+        },
+        "claims-by-route": {
+          "key": [
+            "date",
+            "route_group",
+            "route",
+            "route_detail"
+          ],
+          "dateField": "date"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "quarterly",
+      "path": "data/quarterly.csv",
+      "title": "UK asylum claims, initial decisions, grant rate and people waiting each quarter since 2001",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Last day of the quarter covered, and the date of the waiting figures."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "quarter",
+            "type": "string",
+            "description": "Quarter of the calendar year, Q1 to Q4."
+          },
+          {
+            "name": "claims_people",
+            "type": "integer",
+            "description": "People who claimed asylum in the quarter: main applicants plus dependants. Blank for 2001, when dependants are not available."
+          },
+          {
+            "name": "claims_main_applicants",
+            "type": "integer",
+            "description": "Main applicants who claimed asylum in the quarter (asylum cases)."
+          },
+          {
+            "name": "decisions_people",
+            "type": "integer",
+            "description": "People who got an initial decision, a grant or a refusal, in the quarter. Blank for 2001, when dependants are not available."
+          },
+          {
+            "name": "decisions_main_applicants",
+            "type": "integer",
+            "description": "Main applicants who got an initial decision, a grant or a refusal, in the quarter."
+          },
+          {
+            "name": "grants_people",
+            "type": "integer",
+            "description": "People granted protection or other leave at initial decision. Blank for 2001, when dependants are not available."
+          },
+          {
+            "name": "grants_main_applicants",
+            "type": "integer",
+            "description": "Main applicants granted protection or other leave at initial decision."
+          },
+          {
+            "name": "refusals_people",
+            "type": "integer",
+            "description": "People refused at initial decision. Blank for 2001, when dependants are not available."
+          },
+          {
+            "name": "refusals_main_applicants",
+            "type": "integer",
+            "description": "Main applicants refused at initial decision."
+          },
+          {
+            "name": "grant_rate",
+            "type": "number",
+            "description": "Share of initial decisions that granted protection or other leave, in percent, main applicants only: grants divided by grants plus refusals. Withdrawn claims and administrative outcomes are left out, as in the Home Office's own grant rate. Calculated by DataHub."
+          },
+          {
+            "name": "withdrawals_people",
+            "type": "integer",
+            "description": "People whose claims were withdrawn, by the claimant or treated as withdrawn by the Home Office. Blank for 2001, when dependants are not available."
+          },
+          {
+            "name": "withdrawals_main_applicants",
+            "type": "integer",
+            "description": "Main applicants whose claims were withdrawn."
+          },
+          {
+            "name": "administrative_people",
+            "type": "integer",
+            "description": "People whose claims closed for administrative reasons, such as void claims. Reported separately from 2020."
+          },
+          {
+            "name": "administrative_main_applicants",
+            "type": "integer",
+            "description": "Main applicants whose claims closed for administrative reasons. Reported separately from 2020."
+          },
+          {
+            "name": "waiting_people",
+            "type": "integer",
+            "description": "People waiting for an initial decision on the last day of the quarter, main applicants plus dependants. From June 2010."
+          },
+          {
+            "name": "waiting_main_applicants",
+            "type": "integer",
+            "description": "Main applicants waiting for an initial decision on the last day of the quarter (asylum cases). From June 2010."
+          },
+          {
+            "name": "waiting_counts_claims_since",
+            "type": "date",
+            "description": "Method marker. Figures up to December 2022 count open claims made since 1 April 2006; from March 2023, when the source moved to a new caseworking system, open claims made since 5 March 2007."
+          },
+          {
+            "name": "further_review_people",
+            "type": "integer",
+            "description": "People who had an initial decision but whose case was still open, for example at appeal, on the last day of the quarter. June 2010 to December 2022 only; the source says it may be an undercount."
+          }
+        ]
+      }
+    },
+    {
+      "name": "claims-by-nationality",
+      "path": "data/claims-by-nationality.csv",
+      "title": "People claiming asylum in the UK by nationality each quarter since 2001",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date",
+          "nationality"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Last day of the quarter in which the claims were made."
+          },
+          {
+            "name": "nationality",
+            "type": "string",
+            "description": "Nationality of the claimant, as named by the Home Office."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World region of the nationality, as grouped by the Home Office."
+          },
+          {
+            "name": "main_applicants",
+            "type": "integer",
+            "description": "Main applicants who claimed asylum. One main applicant is one asylum case."
+          },
+          {
+            "name": "dependants",
+            "type": "integer",
+            "description": "Partners and children included in a main applicant's claim, who claimed asylum. Blank for 2001, when the source has none."
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People who claimed asylum: main applicants plus dependants. Blank for 2001, when dependants are not available."
+          }
+        ]
+      }
+    },
+    {
+      "name": "decisions-by-nationality",
+      "path": "data/decisions-by-nationality.csv",
+      "title": "Asylum grants, refusals, withdrawals and grant rate by nationality each quarter since 2001",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date",
+          "nationality"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Last day of the quarter in which the decisions were made."
+          },
+          {
+            "name": "nationality",
+            "type": "string",
+            "description": "Nationality of the claimant, as named by the Home Office."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World region of the nationality, as grouped by the Home Office."
+          },
+          {
+            "name": "grants_people",
+            "type": "integer",
+            "description": "People granted protection or other leave at initial decision. Blank for 2001, when dependants are not available."
+          },
+          {
+            "name": "refusals_people",
+            "type": "integer",
+            "description": "People refused at initial decision. Blank for 2001, when dependants are not available."
+          },
+          {
+            "name": "withdrawals_people",
+            "type": "integer",
+            "description": "People whose claims were withdrawn. Blank for 2001, when dependants are not available."
+          },
+          {
+            "name": "grants_main_applicants",
+            "type": "integer",
+            "description": "Main applicants granted protection or other leave at initial decision."
+          },
+          {
+            "name": "refusals_main_applicants",
+            "type": "integer",
+            "description": "Main applicants refused at initial decision."
+          },
+          {
+            "name": "withdrawals_main_applicants",
+            "type": "integer",
+            "description": "Main applicants whose claims were withdrawn."
+          },
+          {
+            "name": "grant_rate",
+            "type": "number",
+            "description": "Share of initial decisions that granted protection or other leave, in percent, main applicants only: grants divided by grants plus refusals. Withdrawn claims and administrative outcomes are left out, as in the Home Office's own grant rate. Blank where there were no grants or refusals of main applicants. Calculated by DataHub."
+          }
+        ]
+      }
+    },
+    {
+      "name": "decisions-by-outcome",
+      "path": "data/decisions-by-outcome.csv",
+      "title": "Asylum initial decisions by detailed outcome each quarter since 2001",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date",
+          "outcome_group",
+          "outcome"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Last day of the quarter in which the outcome was recorded."
+          },
+          {
+            "name": "outcome_group",
+            "type": "string",
+            "description": "Granted protection, Granted other leave, Refused, Withdrawn or Administrative outcome. Only grants and refusals count as initial decisions.",
+            "constraints": {
+              "enum": [
+                "Granted protection",
+                "Granted other leave",
+                "Refused",
+                "Withdrawn",
+                "Administrative outcome"
+              ]
+            }
+          },
+          {
+            "name": "outcome",
+            "type": "string",
+            "description": "Detailed outcome, as named by the Home Office, for example Refugee Permission or Implicit Withdrawal."
+          },
+          {
+            "name": "main_applicants",
+            "type": "integer",
+            "description": "Main applicants with this outcome. One main applicant is one asylum case."
+          },
+          {
+            "name": "dependants",
+            "type": "integer",
+            "description": "Partners and children included in a main applicant's claim, with this outcome. Blank for 2001, when the source has none."
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People with this outcome: main applicants plus dependants. Blank for 2001, when dependants are not available."
+          }
+        ]
+      }
+    },
+    {
+      "name": "waiting-by-nationality",
+      "path": "data/waiting-by-nationality.csv",
+      "title": "People waiting for an initial asylum decision by nationality each quarter since June 2010",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date",
+          "nationality"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of the count: the last day of the quarter."
+          },
+          {
+            "name": "nationality",
+            "type": "string",
+            "description": "Nationality of the claimant, as named by the Home Office."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World region of the nationality, as grouped by the Home Office."
+          },
+          {
+            "name": "main_applicants",
+            "type": "integer",
+            "description": "Main applicants waiting for an initial decision. One main applicant is one asylum case."
+          },
+          {
+            "name": "dependants",
+            "type": "integer",
+            "description": "Partners and children included in a main applicant's claim, waiting for an initial decision."
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People waiting for an initial decision: main applicants plus dependants."
+          },
+          {
+            "name": "counts_claims_since",
+            "type": "date",
+            "description": "Method marker. Figures up to December 2022 count open claims made since 1 April 2006; from March 2023, when the source moved to a new caseworking system, open claims made since 5 March 2007."
+          }
+        ]
+      }
+    },
+    {
+      "name": "waiting-by-duration",
+      "path": "data/waiting-by-duration.csv",
+      "title": "People waiting for an initial asylum decision by time waited each quarter since June 2010",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date",
+          "time_waiting"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date of the count: the last day of the quarter."
+          },
+          {
+            "name": "time_waiting",
+            "type": "string",
+            "description": "How long the claim had been waiting.",
+            "constraints": {
+              "enum": [
+                "Less than 3 months",
+                "3 months to less than 6 months",
+                "6 months to less than 12 months",
+                "12 months or more"
+              ]
+            }
+          },
+          {
+            "name": "main_applicants",
+            "type": "integer",
+            "description": "Main applicants waiting for an initial decision. One main applicant is one asylum case."
+          },
+          {
+            "name": "dependants",
+            "type": "integer",
+            "description": "Partners and children included in a main applicant's claim, waiting for an initial decision."
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People waiting for an initial decision: main applicants plus dependants."
+          },
+          {
+            "name": "counts_claims_since",
+            "type": "date",
+            "description": "Method marker. Figures up to December 2022 count open claims made since 1 April 2006; from March 2023, when the source moved to a new caseworking system, open claims made since 5 March 2007."
+          }
+        ]
+      }
+    },
+    {
+      "name": "claims-by-route",
+      "path": "data/claims-by-route.csv",
+      "title": "People claiming asylum by how they came to the UK, small boats and visas included, each quarter since 2018",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date",
+          "route_group",
+          "route",
+          "route_detail"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Last day of the quarter in which the claims were made."
+          },
+          {
+            "name": "route_group",
+            "type": "string",
+            "description": "Illegal Entry Routes, Visas and Other Leave, or Other, as named by the Home Office."
+          },
+          {
+            "name": "route",
+            "type": "string",
+            "description": "Route before the claim, for example Small Boat or Study Visa."
+          },
+          {
+            "name": "route_detail",
+            "type": "string",
+            "description": "Finer split of work visas; the same as the route for all other routes."
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "People claiming asylum, main applicants plus dependants. 2018 and 2019 are source estimates, rounded to the nearest 100 (nearest 10 below 100)."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "people-waiting",
+      "title": "People waiting for a UK asylum decision fell from 175,000 in June 2023 to 41,000 in September 2026",
+      "description": "People, and main applicants alone, waiting for an initial decision at the end of each quarter since June 2010. The jump in dependants in March 2023 came as the Home Office moved to a new caseworking system.",
+      "resources": [
+        "quarterly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "calculate": "toDate(datum.date)",
+            "as": "day"
+          },
+          {
+            "calculate": "toNumber(datum.waiting_people)",
+            "as": "People"
+          },
+          {
+            "calculate": "toNumber(datum.waiting_main_applicants)",
+            "as": "Main applicants only"
+          },
+          {
+            "filter": "datum.People > 0"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "People",
+                "as": "top"
+              },
+              {
+                "op": "max",
+                "field": "day",
+                "as": "last"
+              }
+            ]
+          },
+          {
+            "fold": [
+              "People",
+              "Main applicants only"
+            ],
+            "as": [
+              "series",
+              "people"
+            ]
+          },
+          {
+            "calculate": "format(round(datum.people / 1000) * 1000, ',d') + ' people in ' + utcFormat(datum.day, '%B %Y')",
+            "as": "label"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.2,
+              "clip": false
+            },
+            "encoding": {
+              "x": {
+                "field": "day",
+                "type": "temporal",
+                "axis": {
+                  "title": "Quarter end",
+                  "format": "%Y",
+                  "tickCount": "year",
+                  "labelOverlap": true,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "people",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Waiting for an initial decision",
+                  "format": ",d",
+                  "tickCount": 5
+                },
+                "scale": {
+                  "zero": true,
+                  "nice": true
+                }
+              },
+              "color": {
+                "field": "series",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "People",
+                    "Main applicants only"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top",
+                  "labelLimit": 400,
+                  "symbolType": "stroke"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "series",
+                  "title": "Counted"
+                },
+                {
+                  "field": "day",
+                  "type": "temporal",
+                  "title": "At the end of",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "people",
+                  "type": "quantitative",
+                  "title": "Waiting",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.series == 'People' && datum.people == datum.top"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -16,
+              "dy": -2,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827",
+              "clip": false
+            },
+            "encoding": {
+              "x": {
+                "field": "day",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "people",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "label",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.series == 'People' && time(datum.day) == time(datum.last)"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -2,
+              "dy": 38,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827",
+              "clip": false
+            },
+            "encoding": {
+              "x": {
+                "field": "day",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "people",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "label",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "claims-and-decisions",
+      "title": "In 2022, 95,000 people claimed asylum in the UK and 23,000 got a first decision",
+      "description": "People claiming asylum and people granted or refused at initial decision each calendar year since 2002. Decisions overtook claims in 2023 and again in 2025.",
+      "resources": [
+        "quarterly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr >= 2002"
+          },
+          {
+            "calculate": "toNumber(datum.claims_people)",
+            "as": "c"
+          },
+          {
+            "calculate": "toNumber(datum.decisions_people)",
+            "as": "d"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "c",
+                "as": "Claimed asylum"
+              },
+              {
+                "op": "sum",
+                "field": "d",
+                "as": "Got an initial decision"
+              },
+              {
+                "op": "count",
+                "as": "quarters"
+              }
+            ],
+            "groupby": [
+              "yr"
+            ]
+          },
+          {
+            "filter": "datum.quarters == 4"
+          },
+          {
+            "fold": [
+              "Claimed asylum",
+              "Got an initial decision"
+            ],
+            "as": [
+              "series",
+              "people"
+            ]
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2.2,
+          "clip": false
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "axis": {
+              "title": "Year",
+              "format": "d",
+              "tickMinStep": 1,
+              "tickCount": 8,
+              "grid": false
+            },
+            "scale": {
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "people",
+            "type": "quantitative",
+            "axis": {
+              "title": "People per year",
+              "format": ",d",
+              "tickCount": 5
+            },
+            "scale": {
+              "zero": true,
+              "nice": true
+            }
+          },
+          "color": {
+            "field": "series",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "Claimed asylum",
+                "Got an initial decision"
+              ],
+              "range": [
+                "#111827",
+                "#8b929d"
+              ]
+            },
+            "legend": {
+              "orient": "top",
+              "labelLimit": 400,
+              "symbolType": "stroke"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "series",
+              "title": "People who"
+            },
+            {
+              "field": "yr",
+              "type": "quantitative",
+              "title": "Year",
+              "format": "d"
+            },
+            {
+              "field": "people",
+              "type": "quantitative",
+              "title": "People",
+              "format": ",d"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

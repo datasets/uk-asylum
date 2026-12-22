@@ -1,0 +1,391 @@
+date,route_group,route,route_detail,people
+2018-03-31,Illegal Entry Routes,Clandestine,Clandestine,3300
+2018-03-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1000
+2018-03-31,Illegal Entry Routes,Small Boat,Small Boat,10
+2018-03-31,Other,Other,Other,1700
+2018-03-31,Visas and Other Leave,Other Leave,Other Leave,300
+2018-03-31,Visas and Other Leave,Study Visa,Study Visa,1300
+2018-03-31,Visas and Other Leave,Visitor Visa,Visitor Visa,1200
+2018-03-31,Visas and Other Leave,Work Visa,All work visas (not split before 2020),100
+2018-06-30,Illegal Entry Routes,Clandestine,Clandestine,3200
+2018-06-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1100
+2018-06-30,Illegal Entry Routes,Small Boat,Small Boat,10
+2018-06-30,Other,Other,Other,1700
+2018-06-30,Visas and Other Leave,Other Leave,Other Leave,300
+2018-06-30,Visas and Other Leave,Study Visa,Study Visa,1200
+2018-06-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1200
+2018-06-30,Visas and Other Leave,Work Visa,All work visas (not split before 2020),100
+2018-09-30,Illegal Entry Routes,Clandestine,Clandestine,4100
+2018-09-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1300
+2018-09-30,Illegal Entry Routes,Small Boat,Small Boat,40
+2018-09-30,Other,Other,Other,1500
+2018-09-30,Visas and Other Leave,Other Leave,Other Leave,300
+2018-09-30,Visas and Other Leave,Study Visa,Study Visa,1200
+2018-09-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1300
+2018-09-30,Visas and Other Leave,Work Visa,All work visas (not split before 2020),200
+2018-12-31,Illegal Entry Routes,Clandestine,Clandestine,4600
+2018-12-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1500
+2018-12-31,Illegal Entry Routes,Small Boat,Small Boat,300
+2018-12-31,Other,Other,Other,2000
+2018-12-31,Visas and Other Leave,Other Leave,Other Leave,300
+2018-12-31,Visas and Other Leave,Study Visa,Study Visa,1200
+2018-12-31,Visas and Other Leave,Visitor Visa,Visitor Visa,1300
+2018-12-31,Visas and Other Leave,Work Visa,All work visas (not split before 2020),100
+2019-03-31,Illegal Entry Routes,Clandestine,Clandestine,4900
+2019-03-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1200
+2019-03-31,Illegal Entry Routes,Small Boat,Small Boat,200
+2019-03-31,Other,Other,Other,1900
+2019-03-31,Visas and Other Leave,Other Leave,Other Leave,400
+2019-03-31,Visas and Other Leave,Study Visa,Study Visa,1300
+2019-03-31,Visas and Other Leave,Visitor Visa,Visitor Visa,1500
+2019-03-31,Visas and Other Leave,Work Visa,All work visas (not split before 2020),100
+2019-06-30,Illegal Entry Routes,Clandestine,Clandestine,3800
+2019-06-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1000
+2019-06-30,Illegal Entry Routes,Small Boat,Small Boat,400
+2019-06-30,Other,Other,Other,1900
+2019-06-30,Visas and Other Leave,Other Leave,Other Leave,300
+2019-06-30,Visas and Other Leave,Study Visa,Study Visa,1000
+2019-06-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1400
+2019-06-30,Visas and Other Leave,Work Visa,All work visas (not split before 2020),100
+2019-09-30,Illegal Entry Routes,Clandestine,Clandestine,4500
+2019-09-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1500
+2019-09-30,Illegal Entry Routes,Small Boat,Small Boat,700
+2019-09-30,Other,Other,Other,2000
+2019-09-30,Visas and Other Leave,Other Leave,Other Leave,300
+2019-09-30,Visas and Other Leave,Study Visa,Study Visa,900
+2019-09-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1800
+2019-09-30,Visas and Other Leave,Work Visa,All work visas (not split before 2020),200
+2019-12-31,Illegal Entry Routes,Clandestine,Clandestine,5000
+2019-12-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1600
+2019-12-31,Illegal Entry Routes,Small Boat,Small Boat,500
+2019-12-31,Other,Other,Other,2400
+2019-12-31,Visas and Other Leave,Other Leave,Other Leave,400
+2019-12-31,Visas and Other Leave,Study Visa,Study Visa,900
+2019-12-31,Visas and Other Leave,Visitor Visa,Visitor Visa,1800
+2019-12-31,Visas and Other Leave,Work Visa,All work visas (not split before 2020),200
+2020-03-31,Illegal Entry Routes,Clandestine,Clandestine,3913
+2020-03-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1171
+2020-03-31,Illegal Entry Routes,Small Boat,Small Boat,452
+2020-03-31,Other,Other,Other,2126
+2020-03-31,Visas and Other Leave,Other Leave,Other Leave,328
+2020-03-31,Visas and Other Leave,Study Visa,Study Visa,943
+2020-03-31,Visas and Other Leave,Visitor Visa,Visitor Visa,1678
+2020-03-31,Visas and Other Leave,Work Visa,Other Work Visas,173
+2020-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,47
+2020-06-30,Illegal Entry Routes,Clandestine,Clandestine,1715
+2020-06-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,87
+2020-06-30,Illegal Entry Routes,Small Boat,Small Boat,1947
+2020-06-30,Other,Other,Other,838
+2020-06-30,Visas and Other Leave,Other Leave,Other Leave,217
+2020-06-30,Visas and Other Leave,Study Visa,Study Visa,473
+2020-06-30,Visas and Other Leave,Visitor Visa,Visitor Visa,659
+2020-06-30,Visas and Other Leave,Work Visa,Other Work Visas,124
+2020-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,42
+2020-09-30,Illegal Entry Routes,Clandestine,Clandestine,2577
+2020-09-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,537
+2020-09-30,Illegal Entry Routes,Small Boat,Small Boat,4303
+2020-09-30,Other,Other,Other,1295
+2020-09-30,Visas and Other Leave,Other Leave,Other Leave,341
+2020-09-30,Visas and Other Leave,Study Visa,Study Visa,560
+2020-09-30,Visas and Other Leave,Visitor Visa,Visitor Visa,897
+2020-09-30,Visas and Other Leave,Work Visa,Other Work Visas,139
+2020-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,37
+2020-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,2
+2020-12-31,Illegal Entry Routes,Clandestine,Clandestine,3554
+2020-12-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,679
+2020-12-31,Illegal Entry Routes,Small Boat,Small Boat,1358
+2020-12-31,Other,Other,Other,2087
+2020-12-31,Visas and Other Leave,Other Leave,Other Leave,391
+2020-12-31,Visas and Other Leave,Study Visa,Study Visa,795
+2020-12-31,Visas and Other Leave,Visitor Visa,Visitor Visa,937
+2020-12-31,Visas and Other Leave,Work Visa,Other Work Visas,141
+2020-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,34
+2020-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,6
+2021-03-31,Illegal Entry Routes,Clandestine,Clandestine,2707
+2021-03-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,360
+2021-03-31,Illegal Entry Routes,Small Boat,Small Boat,1277
+2021-03-31,Other,Other,Other,1015
+2021-03-31,Visas and Other Leave,Other Leave,Other Leave,245
+2021-03-31,Visas and Other Leave,Study Visa,Study Visa,735
+2021-03-31,Visas and Other Leave,Visitor Visa,Visitor Visa,716
+2021-03-31,Visas and Other Leave,Work Visa,Other Work Visas,98
+2021-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,33
+2021-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,5
+2021-06-30,Illegal Entry Routes,Clandestine,Clandestine,2662
+2021-06-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,447
+2021-06-30,Illegal Entry Routes,Small Boat,Small Boat,4328
+2021-06-30,Other,Other,Other,1505
+2021-06-30,Visas and Other Leave,Other Leave,Other Leave,286
+2021-06-30,Visas and Other Leave,Study Visa,Study Visa,524
+2021-06-30,Visas and Other Leave,Visitor Visa,Visitor Visa,617
+2021-06-30,Visas and Other Leave,Work Visa,Health and Care Worker,4
+2021-06-30,Visas and Other Leave,Work Visa,Other Work Visas,137
+2021-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,27
+2021-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,2
+2021-09-30,Illegal Entry Routes,Clandestine,Clandestine,3995
+2021-09-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,913
+2021-09-30,Illegal Entry Routes,Small Boat,Small Boat,9444
+2021-09-30,Other,Other,Other,1825
+2021-09-30,Visas and Other Leave,Other Leave,Other Leave,277
+2021-09-30,Visas and Other Leave,Study Visa,Study Visa,617
+2021-09-30,Visas and Other Leave,Visitor Visa,Visitor Visa,623
+2021-09-30,Visas and Other Leave,Work Visa,Other Work Visas,78
+2021-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,27
+2021-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,24
+2021-12-31,Illegal Entry Routes,Clandestine,Clandestine,5250
+2021-12-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1723
+2021-12-31,Illegal Entry Routes,Small Boat,Small Boat,10789
+2021-12-31,Other,Other,Other,2339
+2021-12-31,Visas and Other Leave,Other Leave,Other Leave,278
+2021-12-31,Visas and Other Leave,Study Visa,Study Visa,880
+2021-12-31,Visas and Other Leave,Visitor Visa,Visitor Visa,956
+2021-12-31,Visas and Other Leave,Work Visa,Other Work Visas,90
+2021-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,28
+2021-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,56
+2022-03-31,Illegal Entry Routes,Clandestine,Clandestine,4136
+2022-03-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1435
+2022-03-31,Illegal Entry Routes,Small Boat,Small Boat,4313
+2022-03-31,Other,Other,Other,2535
+2022-03-31,Visas and Other Leave,Other Leave,Other Leave,328
+2022-03-31,Visas and Other Leave,Study Visa,Study Visa,1574
+2022-03-31,Visas and Other Leave,Visitor Visa,Visitor Visa,1341
+2022-03-31,Visas and Other Leave,Work Visa,Graduate,2
+2022-03-31,Visas and Other Leave,Work Visa,Health and Care Worker,20
+2022-03-31,Visas and Other Leave,Work Visa,Other Work Visas,168
+2022-03-31,Visas and Other Leave,Work Visa,Skilled Worker,4
+2022-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,31
+2022-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,134
+2022-06-30,Illegal Entry Routes,Clandestine,Clandestine,3777
+2022-06-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1545
+2022-06-30,Illegal Entry Routes,Small Boat,Small Boat,7503
+2022-06-30,Other,Other,Other,2539
+2022-06-30,Visas and Other Leave,Other Leave,Other Leave,358
+2022-06-30,Visas and Other Leave,Study Visa,Study Visa,1904
+2022-06-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1473
+2022-06-30,Visas and Other Leave,Work Visa,Graduate,4
+2022-06-30,Visas and Other Leave,Work Visa,Health and Care Worker,3
+2022-06-30,Visas and Other Leave,Work Visa,Other Work Visas,172
+2022-06-30,Visas and Other Leave,Work Visa,Skilled Worker,4
+2022-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,15
+2022-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,138
+2022-09-30,Illegal Entry Routes,Clandestine,Clandestine,4609
+2022-09-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1581
+2022-09-30,Illegal Entry Routes,Small Boat,Small Boat,16850
+2022-09-30,Other,Other,Other,2229
+2022-09-30,Visas and Other Leave,Other Leave,Other Leave,340
+2022-09-30,Visas and Other Leave,Study Visa,Study Visa,1990
+2022-09-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1759
+2022-09-30,Visas and Other Leave,Work Visa,Graduate,11
+2022-09-30,Visas and Other Leave,Work Visa,Health and Care Worker,3
+2022-09-30,Visas and Other Leave,Work Visa,Other Work Visas,149
+2022-09-30,Visas and Other Leave,Work Visa,Skilled Worker,5
+2022-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,35
+2022-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,807
+2022-12-31,Illegal Entry Routes,Clandestine,Clandestine,4639
+2022-12-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1883
+2022-12-31,Illegal Entry Routes,Small Boat,Small Boat,12567
+2022-12-31,Other,Other,Other,3199
+2022-12-31,Visas and Other Leave,Other Leave,Other Leave,351
+2022-12-31,Visas and Other Leave,Study Visa,Study Visa,2840
+2022-12-31,Visas and Other Leave,Visitor Visa,Visitor Visa,2285
+2022-12-31,Visas and Other Leave,Work Visa,Graduate,20
+2022-12-31,Visas and Other Leave,Work Visa,Health and Care Worker,10
+2022-12-31,Visas and Other Leave,Work Visa,Other Work Visas,197
+2022-12-31,Visas and Other Leave,Work Visa,Skilled Worker,10
+2022-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,46
+2022-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,1136
+2023-03-31,Illegal Entry Routes,Clandestine,Clandestine,3167
+2023-03-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1366
+2023-03-31,Illegal Entry Routes,Small Boat,Small Boat,4131
+2023-03-31,Other,Other,Other,3481
+2023-03-31,Visas and Other Leave,Other Leave,Other Leave,355
+2023-03-31,Visas and Other Leave,Study Visa,Study Visa,2926
+2023-03-31,Visas and Other Leave,Visitor Visa,Visitor Visa,2218
+2023-03-31,Visas and Other Leave,Work Visa,Graduate,37
+2023-03-31,Visas and Other Leave,Work Visa,Health and Care Worker,55
+2023-03-31,Visas and Other Leave,Work Visa,Other Work Visas,148
+2023-03-31,Visas and Other Leave,Work Visa,Skilled Worker,25
+2023-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,41
+2023-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,585
+2023-06-30,Illegal Entry Routes,Clandestine,Clandestine,2287
+2023-06-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1012
+2023-06-30,Illegal Entry Routes,Small Boat,Small Boat,7527
+2023-06-30,Other,Other,Other,3202
+2023-06-30,Visas and Other Leave,Other Leave,Other Leave,298
+2023-06-30,Visas and Other Leave,Study Visa,Study Visa,2571
+2023-06-30,Visas and Other Leave,Visitor Visa,Visitor Visa,2013
+2023-06-30,Visas and Other Leave,Work Visa,Graduate,50
+2023-06-30,Visas and Other Leave,Work Visa,Health and Care Worker,111
+2023-06-30,Visas and Other Leave,Work Visa,Other Work Visas,116
+2023-06-30,Visas and Other Leave,Work Visa,Skilled Worker,51
+2023-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,34
+2023-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,319
+2023-09-30,Illegal Entry Routes,Clandestine,Clandestine,2061
+2023-09-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1386
+2023-09-30,Illegal Entry Routes,Small Boat,Small Boat,12949
+2023-09-30,Other,Other,Other,3275
+2023-09-30,Visas and Other Leave,Other Leave,Other Leave,319
+2023-09-30,Visas and Other Leave,Study Visa,Study Visa,3357
+2023-09-30,Visas and Other Leave,Visitor Visa,Visitor Visa,2306
+2023-09-30,Visas and Other Leave,Work Visa,Graduate,99
+2023-09-30,Visas and Other Leave,Work Visa,Health and Care Worker,245
+2023-09-30,Visas and Other Leave,Work Visa,Other Work Visas,135
+2023-09-30,Visas and Other Leave,Work Visa,Skilled Worker,41
+2023-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,57
+2023-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,593
+2023-12-31,Illegal Entry Routes,Clandestine,Clandestine,2359
+2023-12-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1512
+2023-12-31,Illegal Entry Routes,Small Boat,Small Boat,4936
+2023-12-31,Other,Other,Other,4310
+2023-12-31,Visas and Other Leave,Other Leave,Other Leave,431
+2023-12-31,Visas and Other Leave,Study Visa,Study Visa,4707
+2023-12-31,Visas and Other Leave,Visitor Visa,Visitor Visa,2483
+2023-12-31,Visas and Other Leave,Work Visa,Graduate,122
+2023-12-31,Visas and Other Leave,Work Visa,Health and Care Worker,445
+2023-12-31,Visas and Other Leave,Work Visa,Other Work Visas,116
+2023-12-31,Visas and Other Leave,Work Visa,Skilled Worker,96
+2023-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,43
+2023-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,918
+2024-03-31,Illegal Entry Routes,Clandestine,Clandestine,2367
+2024-03-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1269
+2024-03-31,Illegal Entry Routes,Small Boat,Small Boat,5209
+2024-03-31,Other,Other,Other,3665
+2024-03-31,Visas and Other Leave,Other Leave,Other Leave,510
+2024-03-31,Visas and Other Leave,Study Visa,Study Visa,4242
+2024-03-31,Visas and Other Leave,Visitor Visa,Visitor Visa,2190
+2024-03-31,Visas and Other Leave,Work Visa,Graduate,187
+2024-03-31,Visas and Other Leave,Work Visa,Health and Care Worker,1140
+2024-03-31,Visas and Other Leave,Work Visa,Other Work Visas,95
+2024-03-31,Visas and Other Leave,Work Visa,Skilled Worker,239
+2024-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,71
+2024-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,324
+2024-06-30,Illegal Entry Routes,Clandestine,Clandestine,1919
+2024-06-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1132
+2024-06-30,Illegal Entry Routes,Small Boat,Small Boat,8147
+2024-06-30,Other,Other,Other,3467
+2024-06-30,Visas and Other Leave,Other Leave,Other Leave,488
+2024-06-30,Visas and Other Leave,Study Visa,Study Visa,3820
+2024-06-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1905
+2024-06-30,Visas and Other Leave,Work Visa,Graduate,241
+2024-06-30,Visas and Other Leave,Work Visa,Health and Care Worker,1858
+2024-06-30,Visas and Other Leave,Work Visa,Other Work Visas,115
+2024-06-30,Visas and Other Leave,Work Visa,Skilled Worker,403
+2024-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,73
+2024-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,312
+2024-09-30,Illegal Entry Routes,Clandestine,Clandestine,2025
+2024-09-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1365
+2024-09-30,Illegal Entry Routes,Small Boat,Small Boat,11684
+2024-09-30,Other,Other,Other,4216
+2024-09-30,Visas and Other Leave,Other Leave,Other Leave,778
+2024-09-30,Visas and Other Leave,Study Visa,Study Visa,3702
+2024-09-30,Visas and Other Leave,Visitor Visa,Visitor Visa,2483
+2024-09-30,Visas and Other Leave,Work Visa,Graduate,379
+2024-09-30,Visas and Other Leave,Work Visa,Health and Care Worker,1324
+2024-09-30,Visas and Other Leave,Work Visa,Other Work Visas,147
+2024-09-30,Visas and Other Leave,Work Visa,Skilled Worker,676
+2024-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,98
+2024-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,348
+2024-12-31,Illegal Entry Routes,Clandestine,Clandestine,2366
+2024-12-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1497
+2024-12-31,Illegal Entry Routes,Small Boat,Small Boat,11498
+2024-12-31,Other,Other,Other,3769
+2024-12-31,Visas and Other Leave,Other Leave,Other Leave,1194
+2024-12-31,Visas and Other Leave,Study Visa,Study Visa,4184
+2024-12-31,Visas and Other Leave,Visitor Visa,Visitor Visa,2254
+2024-12-31,Visas and Other Leave,Work Visa,Graduate,511
+2024-12-31,Visas and Other Leave,Work Visa,Health and Care Worker,1347
+2024-12-31,Visas and Other Leave,Work Visa,Other Work Visas,164
+2024-12-31,Visas and Other Leave,Work Visa,Skilled Worker,832
+2024-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,94
+2024-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,441
+2025-03-31,Illegal Entry Routes,Clandestine,Clandestine,2405
+2025-03-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1108
+2025-03-31,Illegal Entry Routes,Small Boat,Small Boat,6669
+2025-03-31,Other,Other,Other,2398
+2025-03-31,Visas and Other Leave,Other Leave,Other Leave,1396
+2025-03-31,Visas and Other Leave,Study Visa,Study Visa,3508
+2025-03-31,Visas and Other Leave,Visitor Visa,Visitor Visa,1615
+2025-03-31,Visas and Other Leave,Work Visa,Graduate,590
+2025-03-31,Visas and Other Leave,Work Visa,Health and Care Worker,1055
+2025-03-31,Visas and Other Leave,Work Visa,Other Work Visas,102
+2025-03-31,Visas and Other Leave,Work Visa,Skilled Worker,690
+2025-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,126
+2025-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,178
+2025-06-30,Illegal Entry Routes,Clandestine,Clandestine,1957
+2025-06-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1011
+2025-06-30,Illegal Entry Routes,Small Boat,Small Boat,12538
+2025-06-30,Other,Other,Other,2269
+2025-06-30,Visas and Other Leave,Other Leave,Other Leave,1413
+2025-06-30,Visas and Other Leave,Study Visa,Study Visa,3098
+2025-06-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1982
+2025-06-30,Visas and Other Leave,Work Visa,Graduate,815
+2025-06-30,Visas and Other Leave,Work Visa,Health and Care Worker,1078
+2025-06-30,Visas and Other Leave,Work Visa,Other Work Visas,100
+2025-06-30,Visas and Other Leave,Work Visa,Skilled Worker,808
+2025-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,118
+2025-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,182
+2025-09-30,Illegal Entry Routes,Clandestine,Clandestine,2068
+2025-09-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1026
+2025-09-30,Illegal Entry Routes,Small Boat,Small Boat,14554
+2025-09-30,Other,Other,Other,2107
+2025-09-30,Visas and Other Leave,Other Leave,Other Leave,1204
+2025-09-30,Visas and Other Leave,Study Visa,Study Visa,3094
+2025-09-30,Visas and Other Leave,Visitor Visa,Visitor Visa,2206
+2025-09-30,Visas and Other Leave,Work Visa,Graduate,1253
+2025-09-30,Visas and Other Leave,Work Visa,Health and Care Worker,1372
+2025-09-30,Visas and Other Leave,Work Visa,Other Work Visas,110
+2025-09-30,Visas and Other Leave,Work Visa,Skilled Worker,845
+2025-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,162
+2025-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,301
+2025-12-31,Illegal Entry Routes,Clandestine,Clandestine,1981
+2025-12-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,1082
+2025-12-31,Illegal Entry Routes,Small Boat,Small Boat,7619
+2025-12-31,Other,Other,Other,1881
+2025-12-31,Visas and Other Leave,Other Leave,Other Leave,1260
+2025-12-31,Visas and Other Leave,Study Visa,Study Visa,2926
+2025-12-31,Visas and Other Leave,Visitor Visa,Visitor Visa,1702
+2025-12-31,Visas and Other Leave,Work Visa,Graduate,1346
+2025-12-31,Visas and Other Leave,Work Visa,Health and Care Worker,1256
+2025-12-31,Visas and Other Leave,Work Visa,Other Work Visas,78
+2025-12-31,Visas and Other Leave,Work Visa,Skilled Worker,701
+2025-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,143
+2025-12-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,425
+2026-03-31,Illegal Entry Routes,Clandestine,Clandestine,1437
+2026-03-31,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,703
+2026-03-31,Illegal Entry Routes,Small Boat,Small Boat,4427
+2026-03-31,Other,Other,Other,1422
+2026-03-31,Visas and Other Leave,Other Leave,Other Leave,1054
+2026-03-31,Visas and Other Leave,Study Visa,Study Visa,2105
+2026-03-31,Visas and Other Leave,Visitor Visa,Visitor Visa,1339
+2026-03-31,Visas and Other Leave,Work Visa,Graduate,1482
+2026-03-31,Visas and Other Leave,Work Visa,Health and Care Worker,1007
+2026-03-31,Visas and Other Leave,Work Visa,Other Work Visas,46
+2026-03-31,Visas and Other Leave,Work Visa,Skilled Worker,679
+2026-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Other,119
+2026-03-31,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,136
+2026-06-30,Illegal Entry Routes,Clandestine,Clandestine,1513
+2026-06-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,538
+2026-06-30,Illegal Entry Routes,Small Boat,Small Boat,7349
+2026-06-30,Other,Other,Other,1185
+2026-06-30,Visas and Other Leave,Other Leave,Other Leave,1496
+2026-06-30,Visas and Other Leave,Study Visa,Study Visa,1317
+2026-06-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1145
+2026-06-30,Visas and Other Leave,Work Visa,Graduate,1049
+2026-06-30,Visas and Other Leave,Work Visa,Health and Care Worker,834
+2026-06-30,Visas and Other Leave,Work Visa,Other Work Visas,57
+2026-06-30,Visas and Other Leave,Work Visa,Skilled Worker,538
+2026-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,57
+2026-06-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,155
+2026-09-30,Illegal Entry Routes,Clandestine,Clandestine,1606
+2026-09-30,Illegal Entry Routes,Entered Without Relevant Documentation,Entered Without Relevant Documentation,713
+2026-09-30,Illegal Entry Routes,Small Boat,Small Boat,6973
+2026-09-30,Other,Other,Other,1501
+2026-09-30,Visas and Other Leave,Other Leave,Other Leave,1509
+2026-09-30,Visas and Other Leave,Study Visa,Study Visa,1302
+2026-09-30,Visas and Other Leave,Visitor Visa,Visitor Visa,1206
+2026-09-30,Visas and Other Leave,Work Visa,Graduate,1259
+2026-09-30,Visas and Other Leave,Work Visa,Health and Care Worker,977
+2026-09-30,Visas and Other Leave,Work Visa,Other Work Visas,42
+2026-09-30,Visas and Other Leave,Work Visa,Skilled Worker,566
+2026-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Other,79
+2026-09-30,Visas and Other Leave,Work Visa,Temporary Worker - Seasonal Worker,267

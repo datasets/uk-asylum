@@ -21,7 +21,7 @@ Claims and decisions start in 2001, people waiting in June 2010.
 
 - **People or main applicants.** One main applicant is one case; "people" adds partners and children in the claim. The source has only main applicants for 2001, so people are blank that year. Grant rates use main applicants, as the Home Office does.
 - **Decisions are first decisions**: grants plus refusals, without withdrawn claims or later appeals.
-- **The waiting count changed in March 2023** with a new caseworking system. It counted open claims made since April 2006 before, and since March 2007 after. The Home Office also says some dependants waiting a year or more were left open by mistake, mainly before June 2026, so part of the fall in people is record cleaning. Main applicants are the safer comparison.
+- **The waiting count changed in March 2023** with a new caseworking system. It counted open claims made since April 2006 before, and since March 2007 after. The Home Office also says some dependants waiting a year or more were left open by mistake, mainly before June 2026, so part of the fall in people may be corrected records. Main applicants are the safer comparison.
 - **2026 claims and decisions are provisional.** Claims by route are official statistics in development, and rounded for 2018 and 2019.
 
 ## Source and licence
@@ -30,4 +30,4 @@ Home Office, [Immigration system statistics data tables](https://www.gov.uk/gove
 
 ## Upkeep
 
-Updated quarterly. The Home Office publishes in late February, May, August and November; a job checks every month, rebuilds the files and publishes them if they pass a data check. The figures quoted above are from the November 2026 release.
+Updated quarterly. The Home Office publishes in late February, May, August and November; a job checks every month and publishes if the data check passes. The figures quoted above are from the November 2026 release.

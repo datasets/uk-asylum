@@ -4,14 +4,14 @@ On 30 September 2026, 41,000 people were waiting for a first decision on a UK as
 
 - **The backlog fell by three quarters in just over three years.** The June 2023 peak is the highest since the quarterly series began in 2010. Counting main applicants alone, it fell from 134,000 to 33,000. In June 2023, half of the people waiting had waited a year or more; by September 2026 it was a quarter.
 - **The backlog grew when decisions fell behind claims.** In 2022, 95,000 people claimed asylum and 23,000 got a first decision. In 2025, 102,000 claimed and 136,000 got a decision.
-- **A smaller share now succeeds at the first decision.** The grant rate was 76% in 2022 and 38% in the year to September 2026. The lowest year was 2004, at 12%. Among the 20 nationalities claiming most, it now runs from 91% for Sudanese to under 1% for Indians.
+- **A smaller share now succeeds at the first decision.** The grant rate was 76% in 2022 and 38% in the year to September 2026. The lowest year since 2001 was 2004, at 12%. Among the 20 nationalities claiming most, it now runs from 91% for Yemenis and Sudanese to under 1% for Indians.
 - **Claims have dropped by a third.** 74,000 people claimed asylum in the year to September 2026, down from 110,000 a year earlier. Of the 74,000, 26,000 had arrived by small boat.
 
 ## Data
 
 - `quarterly.csv`: national claims, decisions, grant rate, withdrawals and people waiting.
 - `claims-by-nationality.csv`, `decisions-by-nationality.csv`, `waiting-by-nationality.csv`: the same by nationality.
-- `decisions-by-outcome.csv`: each type of grant, refusal and withdrawal.
+- `decisions-by-outcome.csv`: each type of grant, refusal, withdrawal and administrative outcome.
 - `waiting-by-duration.csv`: people waiting by time waited.
 - `claims-by-route.csv`: claims by small boat, visa and other routes, from 2018.
 
